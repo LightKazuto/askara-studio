@@ -4,7 +4,6 @@ import { ArrowUpRight } from "../icons";
 const stats = [
   ["12", "+", "Aplikasi dirilis"],
   ["8.5K", "+", "Pengguna aktif"],
-  ["4.9", "★", "Rating pengguna"],
 ];
 
 export default function Hero() {
@@ -34,7 +33,7 @@ export default function Hero() {
             {stats.map(([value, mark, label], i) => (
               <div key={label} className="flex items-center gap-7">
                 {i > 0 && <div className="h-8 w-px bg-white/10" />}
-                <div><p className="text-2xl font-semibold">{value}<span className="text-[#a6ff59]">{mark}</span></p><p className="text-xs text-white/35">{label}</p></div>
+                <div><p className="text-2xl font-semibold">{value}<span className="text-[var(--accent)]">{mark}</span></p><p className="text-xs text-white/35">{label}</p></div>
               </div>
             ))}
           </div>

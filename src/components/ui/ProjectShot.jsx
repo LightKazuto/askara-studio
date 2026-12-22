@@ -5,14 +5,14 @@ export default function ProjectShot({ image, project, url }) {
   const [failed, setFailed] = useState(false);
 
   const frame = (
-    <div className="group/shot relative aspect-[16/10] overflow-hidden rounded-xl border border-white/10 bg-[#0b0e13]">
-      <div className="absolute inset-x-0 top-0 z-10 flex h-6 items-center gap-1 border-b border-white/[0.06] bg-[#0b0e13]/90 px-2.5">
+    <div className="group/shot relative aspect-[16/10] overflow-hidden rounded-xl border border-white/10 bg-[var(--surf)]">
+      <div className="absolute inset-x-0 top-0 z-10 flex h-6 items-center gap-1 border-b border-white/[0.06] bg-[var(--surf)]/90 px-2.5">
         <span className="h-1.5 w-1.5 rounded-full bg-[#ff675f]" />
         <span className="h-1.5 w-1.5 rounded-full bg-[#ffc45c]" />
         <span className="h-1.5 w-1.5 rounded-full bg-[#56c98f]" />
       </div>
       {failed ? (
-        <div className="grid h-full place-items-center bg-gradient-to-br from-[#171c25] to-[#0c0f14] pt-6 text-xs text-white/30">
+        <div className="grid h-full place-items-center bg-gradient-to-br from-[var(--surf3)] to-[var(--surf)] pt-6 text-xs text-white/30">
           Screenshot {project}
         </div>
       ) : (

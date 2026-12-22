@@ -6,7 +6,7 @@ export default function Contact() {
       <div className="cta-panel relative mx-auto max-w-7xl overflow-hidden rounded-3xl border border-white/10 px-6 py-20 text-center sm:px-10 sm:py-24">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(140,92,255,.45),transparent_55%)]" />
         <div className="relative">
-          <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#a6ff59]/25 bg-[#a6ff59]/5 px-3 py-1.5 text-xs text-[#a6ff59]">
+          <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#a6ff59]/25 bg-[#a6ff59]/5 px-3 py-1.5 text-xs text-[var(--accent)]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#a6ff59]" /> Siap
             untuk mulai?
           </span>

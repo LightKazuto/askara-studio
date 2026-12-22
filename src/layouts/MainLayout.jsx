@@ -20,7 +20,7 @@ function ScrollManager() {
 
 export default function MainLayout() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#090b0f] text-white">
+    <main className="min-h-screen overflow-hidden bg-[var(--bg)] text-white">
       <ScrollManager />
       <Navbar />
       <Outlet />

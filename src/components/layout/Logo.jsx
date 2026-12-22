@@ -23,7 +23,7 @@ export default function Logo() {
         </svg>
       </span>
       <span className="font-semibold tracking-tight text-white">
-        askara<span className="text-[#a6ff59]">.</span>studio
+        askara<span className="text-[var(--accent)]">.</span>studio
       </span>
     </Link>
   );

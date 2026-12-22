@@ -1,6 +1,23 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
+@custom-variant light (&:where(.light, .light *));
+
+:root {
+  --bg: #090b0f; --bg2: #0d1015; --surf: #0b0e13; --surf2: #0e1117; --surf3: #151921;
+  --ink: #ffffff; --on-ink: #090b0f; --accent: #a6ff59; --grad-a: #ffffff;
+  color-scheme: dark;
+}
+:root.light {
+  --bg: #f6f7fa; --bg2: #ffffff; --surf: #eef0f5; --surf2: #ffffff; --surf3: #e6e9f0;
+  --ink: #0f1218; --on-ink: #ffffff; --accent: #3d7a00; --grad-a: #0f1218;
+  color-scheme: light;
+}
+
+@theme {
+  --color-white: var(--ink);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -10,7 +27,9 @@
 
   body {
     font-family: "Manrope", sans-serif;
-    background: #090b0f;
+    background: var(--bg);
+    color: var(--ink);
+    transition: background-color .25s, color .25s;
   }
 
   ::selection {
@@ -20,7 +39,7 @@
 }
 
 .text-gradient {
-  background: linear-gradient(100deg, #ffffff 5%, #b6a1ff 52%, #8c5cff 100%);
+  background: linear-gradient(100deg, var(--grad-a) 5%, #b6a1ff 52%, #8c5cff 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -32,13 +51,13 @@
 }
 
 .product-visual {
-  background-color: #0b0e13;
+  background-color: var(--surf);
 }
 
 .cta-panel {
   background:
     linear-gradient(rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)),
-    #0e1117;
+    var(--surf2);
 }
 
 .cta-panel::before {
