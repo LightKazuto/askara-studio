@@ -16,7 +16,11 @@ export default function useProjects() {
             category: p.category,
             description: p.description,
             image: p.image_url,
-            url: p.url,
+            // Tanpa https:// browser menganggapnya path di situs ini
+            url:
+              p.url && !/^https?:\/\//i.test(p.url)
+                ? `https://${p.url}`
+                : p.url,
             tags: p.tags ?? [],
           })),
         }),
